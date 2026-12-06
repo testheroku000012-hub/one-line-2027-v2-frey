@@ -1,8 +1,8 @@
 # One Line, 2027 — v2
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
-[![Prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
-[![Entrant il1-bam](https://img.shields.io/badge/entrant-il1--bam-0ea5e9)](https://make.fun/u/il1-bam)
+[![make.fun · u-coral-puffin-64-5894-one-line-2027-20187d89](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/testheroku000012-hub/one-line-2027-v2-frey/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-one-line-2027-20187d89/testheroku000012-hub/one-line-2027-v2-frey/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89)
 
 A re-entry for the make.fun bounty
 [One Line, 2027](https://make.fun/bounty/u-coral-puffin-64-5894-one-line-2027-20187d89)
